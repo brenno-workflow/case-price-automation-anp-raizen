@@ -74,7 +74,7 @@ price-automation/
 │
 ├── .venv/
 ├── requirements.txt
-├── executar.bat
+├── run.bat
 └── README.md
 ```
 
