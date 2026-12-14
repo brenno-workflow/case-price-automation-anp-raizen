@@ -128,13 +128,23 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
+#.env
 .venv
 env/
 venv/
 ENV/
 env.bak/
 venv.bak/
+
+# Banco de dados
+data/database/anp.db
+data/database/*.db
+data/database/*.sqlite
+data/database/*.sqlite3
+
+# Dados brutos e processados
+data/raw/*
+data/processed/*
 
 # Spyder project settings
 .spyderproject
@@ -179,3 +189,4 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+data/database/anp.db
