@@ -193,7 +193,7 @@ Não é necessário ativar manualmente o ambiente virtual ou digitar comandos no
 
 **Observação:** o arquivo BAT inicia somente o dashboard. A coleta e o processamento dos dados devem ser executados separadamente.
 
-## 10. Banco de dados
+## 10. Arquivos de dados e versionamento
 
 O projeto utiliza SQLite para armazenar os dados coletados e tratados.
 
@@ -204,6 +204,22 @@ data/database/anp.db
 ```
 
 A utilização de um banco local permite consultas estruturadas, armazenamento persistente e integração direta com os módulos de análise e visualização.
+
+Por questões de tamanho e gerenciamento do repositório, os arquivos de dados gerados durante a execução da automação não são versionados no GitHub.
+
+Os seguintes arquivos são ignorados pelo .gitignore:
+
+data/database/anp.db: banco de dados SQLite utilizado pela aplicação.
+
+data/processed/anp_consolidated.csv: arquivo CSV com os dados consolidados.
+
+Esses arquivos são gerados localmente durante a execução das rotinas de coleta e processamento.
+
+Para obter a base de dados, execute os procedimentos descritos nas seções de coleta e processamento deste documento.
+
+Os arquivos originais disponibilizados pela ANP também podem ser obtidos diretamente na fonte pública, por meio da rotina de coleta.
+
+Importante: o dashboard depende da existência do banco data/database/anp.db. Portanto, antes de abrir o aplicativo pela primeira vez, é necessário executar as etapas de coleta, processamento e carregamento da base de dados.
 
 ## 11. Fonte dos dados
 
